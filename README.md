@@ -4,7 +4,7 @@
 
 I build data pipelines that turn raw data from APIs, files and sensors into reliable tables and dashboards. I also work in data analytics and machine learning from exploratory analysis and SQL reporting to training and evaluating models.
 
-📍 Bremen, Germany. Open to data engineering, data analytics, and machine learning roles.
+📍 Bremen, Germany. Open to data engineering, data analytics and machine learning roles.
 
 ### 🚀 Featured projects
 
